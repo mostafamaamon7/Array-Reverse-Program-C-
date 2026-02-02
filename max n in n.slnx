@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="max n in n/max n in n.vcxproj" Id="13871f1b-5634-4fed-8a2e-7f9b41e12cd8" />
+</Solution>
